@@ -1,0 +1,12 @@
+{
+  "scenarios": 100,
+  "timeout_seconds": 30,
+  "failure_threshold": 0.3,
+  "scoring_weights": {
+    "correctness": 0.4,
+    "latency": 0.2,
+    "cost": 0.2,
+    "error_recovery": 0.2
+  },
+  "test_modes": ["smoke", "regression", "stress", "edge_cases"]
+}
